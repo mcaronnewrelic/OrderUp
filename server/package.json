@@ -1,6 +1,6 @@
 {
   "name": "foodme-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "FoodMe Node.js Server",
   "main": "start.js",
   "scripts": {
